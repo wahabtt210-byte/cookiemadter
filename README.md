@@ -38,3 +38,7 @@ exampole code for sob 25
 
 (filter (lambda (pet)
           (> (pet-age pet) 4)) all-pets)
+
+
+
+(define car ( 1 2 3)
